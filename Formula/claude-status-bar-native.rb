@@ -1,8 +1,8 @@
 class ClaudeStatusBarNative < Formula
   desc "Menu bar status for Claude Code, native hooks and a transcript fallback"
   homepage "https://github.com/gtmn/claude-status-bar"
-  url "https://github.com/gtmn/claude-status-bar/archive/refs/tags/v0.4.5.2.tar.gz"
-  sha256 "c369da599c780616c50d54b83f70a701743a54d32490f3e2217304c3a4ba90ea"
+  url "https://github.com/gtmn/claude-status-bar/archive/refs/tags/v0.4.5.3.tar.gz"
+  sha256 "f069b21b182e8659dcfd13a37fb6f1a7734f298e84a697834975cf25066904a9"
   license "MIT"
   head "https://github.com/gtmn/claude-status-bar.git", branch: "main"
 
