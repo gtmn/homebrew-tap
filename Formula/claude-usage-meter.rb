@@ -1,8 +1,8 @@
 class ClaudeUsageMeter < Formula
   desc "Menu bar meter for Claude Code session, weekly and Enterprise budget limits"
   homepage "https://github.com/gtmn/claude-usage-meter"
-  url "https://github.com/gtmn/claude-usage-meter/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "bca7b52068afbb3f6f52bcc266022c6ab9dd0df6d2863ccf2fd5e7b041ec8d08"
+  url "https://github.com/gtmn/claude-usage-meter/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "c2cf73937e93e8139eb0658e102f29346605411cdf1d2a5e163d6b8dd875ad99"
   license "MIT"
   head "https://github.com/gtmn/claude-usage-meter.git", branch: "main"
 
